@@ -1,0 +1,68 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv/
+virtualenv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Дистрибутивы и сборка
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# Базы данных
+*.db
+*.sqlite3
+*.sqlite
+
+# Файлы конфигурации с секретами
+.env
+.env.local
+.env.*.local
+*.env
+
+# Бэкапы
+*.bak
+*.backup
+
+# Логи
+logs/
+*.log
+
+# Проект-специфичные
+# (раскомментируйте если нужно)
+# data/
+# uploads/
+# media/
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+*.temp
