@@ -1,7 +1,7 @@
 from fastapi import APIRouter, status
 from typing import List, Optional
 
-from src.schemas.post import PostResponse, PostCreate, PostUpdate
+from ..schemas.post import PostResponse, PostCreate, PostUpdate
 
 router = APIRouter()
 

@@ -1,7 +1,7 @@
 import asyncio
 import uvicorn
 
-from src.app import create_app
+from  .app import create_app
 
 app = create_app()
 
@@ -11,10 +11,9 @@ async def run() -> None:
         "src.main:app",
         host="127.0.0.1",
         port=8000,
-        reload=True
+        reload=False
     )
     server = uvicorn.Server(config=config)
-
     tasks = (
         asyncio.create_task(server.serve()),
     )

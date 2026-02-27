@@ -1,7 +1,7 @@
 from fastapi import APIRouter, status
 from typing import List
 
-from src.schemas.comment import CommentResponse, CommentCreate, CommentUpdate
+from ..schemas.comment import CommentResponse, CommentCreate, CommentUpdate
 
 router = APIRouter()
 

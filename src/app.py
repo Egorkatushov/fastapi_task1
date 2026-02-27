@@ -1,11 +1,11 @@
 from fastapi import FastAPI
 from starlette.middleware.cors import CORSMiddleware
 
-from src.api.user import router as user_router
-from src.api.post import router as post_router
-from src.api.category import router as category_router
-from src.api.comment import router as comment_router
-from src.api.base import router as base_router
+from .api.user import router as user_router
+from .api.post import router as post_router
+from .api.category import router as category_router
+from .api.comment import router as comment_router
+from .api.base import router as base_router
 
 
 def create_app() -> FastAPI:
